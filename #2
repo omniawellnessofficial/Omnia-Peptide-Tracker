@@ -1,0 +1,10 @@
+import sdk from '@stackblitz/sdk'
+
+sdk.embedProjectId(
+  'elementOrId',
+  'vitejs-vite-tfkkywc2',
+  {
+    forceEmbedLayout: true,
+    openFile: 'src/App.tsx',
+  }
+);
